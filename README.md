@@ -17,7 +17,7 @@
 
 ## Figma로 가져오기
 
-[Figma 작업 링크](https://www.figma.com/design/VTy1zz89kfOSt5ra46GbWj/4-1?node-id=3-2&p=f&t=FlX6QpbJX1JOYVsb-0)
+[Figma 작업 링크](https://www.figma.com/design/F9u8iE3foxgbsLhscSh6fY/4-1-1?node-id=0-1&p=f&t=WvCiNEr5uBp0vwIO-0)
 
 1. Figma에서 새 디자인 파일을 만듭니다.
 2. `figma/화면흐름_Hotspot.svg`를 파일 브라우저에서 Figma 캔버스로 끌어다 놓습니다.
